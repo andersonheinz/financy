@@ -1,0 +1,1 @@
+export { BigNumbersCard } from "./BigNumbersCard";
